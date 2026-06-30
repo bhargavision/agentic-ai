@@ -1,0 +1,162 @@
+first make a db. -> successfully run the vector_db code
+then run the hrAgent.py
+
+
+
+langchain-core, langgraph, pydantic
+pip show langchain
+pip show langchain-ollama
+pip show langchain-community
+pip show langchain-core
+pip show langchain-classic
+pip show faiss-cpu #all rag applis depend on this
+pip show pydantic 
+ollama pull nomic-embed-text
+
+shared this before vector_db.py
+# EMPLOYEE HANDBOOK
+ 
+## Working Hours
+ 
+Employees are expected to work from **9:00 AM to 6:00 PM**, Monday through Friday.
+ 
+## Work From Home
+ 
+Employees may work from home up to **2 days per week** with prior manager approval.
+ 
+## Attendance
+ 
+Employees must maintain regular attendance and inform their manager in advance of any planned absence.
+ 
+## Leave Policy
+ 
+Employees are entitled to:
+ 
+* 12 Casual Leave days per year
+
+* 10 Sick Leave days per year
+
+* Company-declared public holidays
+ 
+## Notice Period
+ 
+The notice period for resignation is **60 days**.
+ 
+## Dress Code
+ 
+Employees are expected to maintain a **business casual** appearance during office hours.
+ 
+## Probation Period
+ 
+All new employees will be on probation for **6 months** from their joining date.
+ 
+## Code of Conduct
+ 
+Employees are expected to:
+ 
+* Maintain professionalism at work
+
+* Treat colleagues respectfully
+
+* Protect company information and assets
+ 
+## Performance Reviews
+ 
+Performance evaluations will be conducted periodically based on job performance, attendance, and professional conduct.
+ 
+## Confidentiality
+ 
+Employees must not disclose confidential company, customer, or project information to unauthorized individuals.
+ 
+## Use of Company Resources
+ 
+Company-provided equipment, software, and internet access should be used primarily for work-related purposes.
+ 
+## Disciplinary Action
+ 
+Violation of company policies may result in disciplinary action, including warnings, suspension, or termination of employment.
+ 
+## Policy Updates
+ 
+The company reserves the right to modify policies and procedures as required. Employees will be informed of any significant changes.
+
+ 
+# LEAVE POLICY
+ 
+Employees are entitled to the following leave benefits annually:
+ 
+* 12 Casual Leaves (CL)
+
+* 10 Sick Leaves (SL)
+
+* 15 Earned Leaves (EL)
+ 
+## Leave Approval
+ 
+* All leave requests must be submitted in advance through the company's leave management system.
+
+* Leave is subject to approval by the reporting manager.
+
+* In case of emergencies, employees must notify their manager as soon as possible.
+ 
+## Casual Leave
+ 
+* Casual Leave is intended for personal work or short absences.
+
+* Unused Casual Leaves cannot be carried forward to the next calendar year.
+ 
+## Sick Leave
+ 
+* Sick Leave may be availed in case of illness or medical emergencies.
+
+* The company may request medical documentation for extended periods of sick leave.
+ 
+## Earned Leave
+ 
+* Earned Leave may be accumulated and carried forward as per company policy.
+
+* Employees are encouraged to plan and utilize their Earned Leave responsibly.
+ 
+## Notice Period
+ 
+* Leave adjustment against the notice period is not permitted.
+
+* Employees serving notice period are expected to complete their assigned responsibilities and handover activities.
+ 
+## Unauthorized Absence
+ 
+* Absence without prior approval or valid justification may result in disciplinary action and salary deduction as per company policy.
+
+ 
+PYTHON DEVELOPER JOB DESCRIPTION
+ 
+Required Skills:
+ 
+- Python
+
+- SQL
+
+- Git
+ 
+Preferred Skills:
+ 
+- Docker
+
+- FastAPI
+
+- LangChain
+ 
+Responsibilities:
+ 
+- Develop APIs
+
+- Build AI applications
+
+- Work with databases
+
+- Participate in code reviews
+ 
+Experience Required:
+ 
+Minimum 2 years
+ 
